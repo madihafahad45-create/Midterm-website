@@ -9,7 +9,7 @@
         padding: 0;
         box-sizing: border-box;
     }
-    header{
+   header{
         background-image: url("https://preview.colorlib.com/theme/uptown/images/bg_1.jpg.webp");
         background-size: cover;
         background-position: center;
@@ -57,11 +57,11 @@ nav ul li a:hover {
 }
  .head h1{
         text-align: center;
-        font-size: 70px;
-        }
+        font-size: 70px;        
+}
 header .head{
     position: relative;
-    top: 180px;
+    top: 220px;
 }
 .link ul{
     display: flex;
@@ -70,7 +70,7 @@ header .head{
  color: rgb(59, 56, 56);
  font-size: 13px;
  position: relative;
-    top: 180px;
+    top: 220px;
 }
 .link ul li a{
     text-decoration: none;
@@ -78,6 +78,81 @@ header .head{
 }
 .link ul li a:hover{
     color: rgba(238, 99, 219, 0.952);
+}
+
+
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.contact-box {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.item {
+  max-width: 220px;
+}
+.icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.item p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.note {
+  font-size: 30px;
+  color: #444;
+  text-align: center;
+}
+.contact section{
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    text-align: center;
+}
+.item h4{
+    margin: 10px 0;
+    font-size: 25px;
+}
+.contact-form-section {
+  padding: 60px 20px;
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+.contact-form {
+  max-width: 700px;
+  margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #cfd8e3;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+.contact-form textarea {
+  height: 160px;
+  resize: none;
+}
+.contact-form button {
+  background: #ff6ec7;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #ff4fb8;
 }
 
 
@@ -132,22 +207,64 @@ footer{
             <li><a href="property.html">Properties</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="contact.html">Contact</a></li>
-            </ul>
+            </ul> 
         </nav>
         <div class="link">
             <ul>
                  <li><a href="index.html">HOME> </a></li>
-                 <li>PROPERTIES> </li>
+                 <li>CONTACT> </li>
             </ul>
         </div>
 
         <div class="head">
 
-            <h1>Choose <br>Your Desired Home</h1>
+            <h1>Contact Us</h1>
             </div>
     </header>
 
-    <footer>
+
+    <section class="contact-section">
+  <div class="contact-box">
+    <div class="item">
+      <div class="icon">📍</div>
+      <h4>Address:</h4>
+      <p>
+        198 West 21st Street, Suite 721<br>
+        New York NY 10016
+      </p>
+    </div>
+
+    <div class="item">
+      <div class="icon">📞</div>
+      <h4>Phone:</h4>
+      <p>+1235 2355 98</p>
+    </div>
+
+    <div class="item">
+      <div class="icon">✉️</div>
+      <h4>Email:</h4>
+      <p>info@yoursite.com</p>
+    </div>
+  </div>
+
+  <p class="note">
+    If you got any questions<br>
+    please do not hesitate to send us a message
+  </p>
+</section>
+
+<section class="contact-form-section">
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="text" placeholder="Subject" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+<footer>
         <div class="footer-box">
             <h3>Uptown</h3>
             <p>Far far away, behind the word mountains, far from the countries.</p>
@@ -196,7 +313,6 @@ footer{
 
     </div>
 </footer>
-
 
 </body>
 </html>

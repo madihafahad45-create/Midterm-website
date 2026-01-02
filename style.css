@@ -24,6 +24,11 @@ padding: 0px;
     margin-right: calc(var(--bs-gutter-x) * -.5);
     margin-left: calc(var(--bs-gutter-x) * -.5);
 } */
+
+.col-lg-10 {
+    flex: 0 0 auto;
+    width: 101.333333%;
+}
     .services{
           background-color: #ffffff; 
        margin-top: 40px;
@@ -37,12 +42,13 @@ padding: 0px;
     display: inline-block;
     margin-bottom: 0;
     color: #e86ed0;
-    font-size: 21px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
     position: relative;
     margin-bottom: 15px;
+    margin-top: 80px;
 }
 .serviceboxes {
     display: flex;
@@ -62,11 +68,13 @@ padding: 0px;
     color: light black;
      /* color: #070606b; */
 }
-.text p{
+.text p {
     text-align: center;
-    
-    /* letter-spacing: 2%; */
     font-family: math;
+      /* margin-left: -81%; */
+    /* margin-left: 323%; */
+     /* width: 700px; */
+
 }
     .subheading2{
     letter-spacing: 2px;
@@ -106,13 +114,17 @@ img.pic-4 {
     width: 100%;
     height: 251px;
 }
-  .text {
-    width: 250px;
+.container-10 {
+    padding-top: 76px;
+    padding-bottom: 76px;
+}
+.text {
+    width: 262px;
     box-shadow: 0 0px 0px 0 rgba(0, 0, 0, 0.2), 0 0px 1px 0 rgba(0, 0, 0, 0.19);
     text-align: center;
     position: relative;
     z-index: 2;
-    top: -108px;
+    top: -61px;
     background-color: white;
     /* padding: 1px; */
     left: 23px;
@@ -221,7 +233,7 @@ button {
     border: none;
     position: relative;
     top: -35px;
-    right: -320px;
+    right: -243px;
     -webkit-transform: translateY(-50%);
     -ms-transform: translateY(-50%);
     transform: translateY(-50%);
@@ -299,6 +311,9 @@ section.ftco-section.ftco-degree-bg.services-section.img.mx-md-5 {
     line-height: 2;
     font-family: sans-serif;
 }
+.media-body.py-md-4 h3 {
+    font-size: 25px;
+}
 h2.mb-3 {
     color: white;
 }
@@ -321,9 +336,9 @@ h2.mb-3 {
     -moz-box-shadow: -20px 5px 14px -15px rgba(0, 0, 0, 0.13);
     box-shadow: -20px 5px 14px -15px rgba(0, 0, 0, 0.13);
     position: relative;
-    left: 617px;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-}
+    left: 10px;
+  
+} 
 #section-counter {
     position: relative;
     z-index: 0;
@@ -347,10 +362,10 @@ img, svg {
     GAP: 18PX;
     JUSTIFY-CONTENT: CENTER;
     MARGIN: auto;
-    MARGIN-TOP: 56PX;
+    MARGIN-TOP: 7PX;
 }
 [type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
-    margin-right: 151px;
+    margin-right: 0px;
     cursor: pointer;
 }
 .picboxes{
@@ -358,6 +373,7 @@ img, svg {
 }
 .pic1{
     flex-direction: column;
+    /* width: 321px; */
 }
 .card-parent-div {
     display: flex;
@@ -372,10 +388,11 @@ img, svg {
 }
 .pic1 img {
     margin-top: 13px;
-    width: 112%;
+    width: 100%;
     margin-bottom: 13px;
-    height: 200px;
-}section.sectionblog {
+    height: 279px;
+}
+section.sectionblog {
     padding: 36px;
 }
 footer {
@@ -522,3 +539,287 @@ nav ul li a {
     color: rgb(0, 0, 0);
     font-size: 14px;
 }
+.agentpic img:hover {
+    scale: 1.1;
+}
+.agentpic {
+    overflow: hidden;
+}
+.text.text-2 {
+    margin: auto;
+    margin-left: -11px;
+    padding: 9px;
+    box-shadow: 2px 2px 18px 1px rgba(0,0,0,0.60);
+}
+h3.james {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.3;
+    font-size: 24px;
+    text-align: justify;
+    font-family: sans-serif;
+}
+.text.text-2 span {
+    font-size: 19px;
+    line-height: 1.8;
+    font-weight: 400;
+    color: #666666;
+    align-items: flex-start;
+    font-family: sans-serif;
+}
+.text.text-2 h4 {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    background: #fff;
+    font-size: 19px;
+    line-height: 1.8;
+    font-weight: 400;
+    color: black;
+    text-align: justify;
+}
+.text.text-2 {
+    margin: auto;
+    margin-left: -11px;
+    padding: 9px;
+    box-shadow: 2px 2px 18px 1px rgba(0,0,0,0.60);
+    padding: 17px;
+}
+.pic1.pic-2 img {
+    width: 100%;
+    height: 200px;
+}
+.ftco-counter .text strong.number {
+    font-weight: 600;
+    font-size: 50px;
+    color: #000000;
+}
+.ftco-counter .text span {
+    display: block;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.7);
+    margin-bottom: 10px;
+    line-height: 1.2;
+    padding-left: 15px;
+    margin-bottom: 0;
+}.py-4 {
+    padding-bottom: 1.5rem !important;
+}
+.hero-wrap.hero-wrap-2 .slider-text {
+    height: 700px !important;
+}
+.slider-text .breadcrumbs {
+    font-size: 14px;
+    margin-bottom: 20px;
+    z-index: 99;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+.slider-text .breadcrumbs span {
+    color: rgba(0, 0, 0, 0.7);
+}
+.slider-text .bread {
+    font-weight: 400 !important;
+    position: relative;
+}
+.slider-text h1 {
+    font-size: 60px;
+    color: #000000;
+    line-height: 1.1;
+    font-weight: 400;
+}
+.col-md-9.ftco-animate.pb-5.text-center.fadeInUp.ftco-animated a {
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.contact-box {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.item {
+  max-width: 220px;
+}
+.icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.item p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.note {
+  font-size: 30px;
+  color: #444;
+  text-align: center;
+}
+.contact section{
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    text-align: center;
+}
+.item h4{
+    margin: 10px 0;
+    font-size: 25px;
+}
+.contact-form-section {
+  padding: 60px 20px;
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+.contact-form {
+  max-width: 700px;
+  margin: auto;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #cfd8e3;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+.contact-form textarea {
+  height: 160px;
+  resize: none;
+}
+.contact-form button {
+  background: #ff6ec7;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #ff4fb8;
+}
+.boxs img{
+    
+    width: 53%;
+     height: 420px;
+     
+     /* text-align: center; */
+     margin-left: 25%;
+}
+.link ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    color: black;
+    font-size: 19px;
+    margin: auto;
+    justify-content: center;
+    align-content: center;
+}
+.head {
+    margin: auto;
+    display: flex;
+}
+.head {
+    margin: auto;
+    display: flex;
+}
+.link {
+    display: flex;
+    margin-top: 15%;
+    /* margin: auto; */
+}
+.link a {
+    text-decoration: none;
+    color: black;
+    margin-left: -25px;
+}
+.head h1 {
+    margin: auto;
+    text-align: center;
+}
+.icon span {
+    color: gray;
+    font-size: 24px;
+    font-weight: 400;
+}
+.container2 {
+    display: flex;
+}
+img.agent-img {
+    width: 26%;
+    HEIGHT: 91PX;
+    BORDER-RADIUS: 50%;
+}
+.imgs {
+    DISPLAY: FLEX;
+    FLEX-DIRECTION: row;
+    JUSTIFY-CONTENT: flex-start;
+    ALIGN-ITEMS: center;
+    GAP: 18PX;
+}
+.agent-name H3 {
+    FONT-SIZE: 20PX;
+    FONT-WEIGHT: 400;
+    FONT-FAMILY: SANS-SERIF;
+}
+.agent-name H5 {
+    FONT-SIZE: 16PX;
+    FONT-WEIGHT: 300;
+    /* FONT-FAMILY: sans-serif; */
+}
+.cart1 {
+    /* BORDER: 1PX SOLID GRAY; */
+    PADDING: 28PX;
+    JUSTIFY-CONTENT: center;
+    ALIGN-ITEMS: center;
+    gap: 32px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 1px 1px 0px rgba(140,134,134,0.76);
+}
+img.agent-img {
+    width: 56%;
+    HEIGHT: 91PX;
+    BORDER-RADIUS: 50%;
+    margin-left: -72px;
+}
+.agent-name {
+    width: 100%;
+}
+.container2 {
+    display: flex;
+    GAP: 14PX;
+    /* box-shadow: 0px 2px 6px 0px rgba(140,134,134,0.76); */
+}
+a.sent {
+    background-color: #ff6ec7;
+    color: white;
+    text-decoration: none;
+    padding: 9px;
+    width: 193px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: sans-serif;
+    padding: 18px;
+}
+.item.ITEM-2 {
+    border-right: 1px solid gray;
+    border-left: 1px solid gray;
+    padding: 0px 40px 0px 40px;
+}
+
+.icon.icon-3 i {
+    color: gray;
+}
+
